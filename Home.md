@@ -36,7 +36,7 @@ Two new folders will be created here during evolutions.,`tmp` and `runs`.
 (more details coming soon)
 
 ### OUR FIRST EVOLUTION
-1) Create a new configuration with the green + button  (you can delete them using the red - button)  and the select it in the list on the left. (you can edit its name by double clicking)
+1) Create a new configuration with the <img src="https://github.com/eagle2com/robogen-gui/blob/master/images/plus.png" width="24"> button (you can delete them using the <img src="https://github.com/eagle2com/robogen-gui/blob/master/images/minus.png" width="24"> button) and then select it in the list on the left. (you can edit its name by double clicking)
 2) Check out the **evolution** tab, it contains sane default values.
 3) Check out the **simulation** tab, it contains sane default values as well.
 4) Check out the **robot** tab, it contains a default robot configuration with only a root node. You can load a pre-existing robot file with the Load button (.txt or .json).( Brain definitions are not yet supported.)
