@@ -1,6 +1,7 @@
 ### FIRST TIME ONLY
-1) Download [robogen-windows](https://robogen.s3.amazonaws.com/robogen-windows.zip) from http://robogen.org/docs/get-started/
-2) Extract it to a folder of your choice. Let's assume it is `C:/path/to/robogen-windows`
+1) Either clone or download 
+2) Download [robogen-windows](https://robogen.s3.amazonaws.com/robogen-windows.zip) from http://robogen.org/docs/get-started/
+3) Extract it to a folder of your choice. Let's assume it is `C:/path/to/robogen-windows`
 
 
 ### GENERAL SETUP
