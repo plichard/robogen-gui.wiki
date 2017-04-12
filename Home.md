@@ -1,5 +1,5 @@
 ### FIRST TIME ONLY
-1) Either clone or [download](https://drive.google.com/open?id=0B7qcoWQ5sRifblpON1h4ODJoQk0) this program.
+1) Either clone/build or [download](https://drive.google.com/open?id=0B7qcoWQ5sRifblpON1h4ODJoQk0) this program.
 2) Extract it to a folder of your choice. Let's assume `C:/path/to/robogen-gui`
 3) Download [robogen-windows](https://robogen.s3.amazonaws.com/robogen-windows.zip) from http://robogen.org/docs/get-started/
 4) Extract it to a folder of your choice. Let's assume `C:/path/to/robogen-windows`
