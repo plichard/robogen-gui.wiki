@@ -10,10 +10,12 @@ We need to tell this program where it can find the robogen executables (evolver,
 1) Open the `config.json` file located in the same directory as this executable
 2) Fill in the run folder of the robogen-windows as follows:
 
+```json
 {
     "__comment:" : "Set the path to the robogen build folder on the next line",
     "build-path" : "C:/path/to/robogen-windows/run"
 }
+```
 
 3) Re-open this program
 
