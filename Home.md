@@ -31,7 +31,7 @@ If you need a new one, go to `File->New Project`.
 A new file called `project.json` is created in this folder. This file is maintained automaticaly, don't touch it. (Unless you know what you are doing)
 Two new folders will be created here during evolutions.,`tmp` and `runs`. 
 - `tmp` contains the setup files for the simulation, evolution and robot that are given to robogen. Don't touch this one neither.
-- `tmp` contains all the results of evolutions, you can access all the files but **don't** delete/change them without using this interface.
+- `runs` contains all the results of evolutions, you can access all the files but **don't** delete/change them without using this interface.
 
 (more details coming soon)
 
