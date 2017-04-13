@@ -47,3 +47,5 @@ Two new folders will be created here during evolutions.,`tmp` and `runs`.
 9) Click on the run entry. (you can rename it by double clicking)
 10) A list of best generations appear in the right-most list view. Click on any of them and hit Simulate. This runs the simulation using the selected best generation of the evolution and shows it in the robogen file-viewer. You can rotate the view with your mouse (WebGL rendering coming soon).
 11) While a run entry is selected, you can hit analyze to plot the fitness max, average and std across all the generations
+
+Hover over a configuration or a run entry to see its folder name.
