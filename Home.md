@@ -49,7 +49,7 @@ Two new folders will be created here during evolutions,`tmp` and `runs`.
 6) Make sure you configuration is selected in the list on the left
 7) Hit evolve
 8) A new `run_xxxxxxx` entry should appear in the middle list view. The name corresponds to the current date__time (and a number).
-9) Click on the run entry. (you can rename it by double clicking)
+9) Click on the run entry. (you can rename it by double clicking and delete with the delete key)
 10) A list of best generations appear in the right-most list view. Click on any of them and hit Simulate. This runs the simulation using the selected best generation of the evolution and shows it in the robogen file-viewer. You can rotate the view with your mouse.
 11) While a run entry is selected, you can hit analyze to plot the fitness max, average and std across all the generations
 12) You can also hit the `WebGL` button and it will generate a `web/webGL.json` file in your project directory. You can drag&drop this file onto the [robogen online viewer](http://robogen.org/app/robogen-webgl-viewer/) to see your robot in action. Don't leave the `web` folder open or the next webgl generation will fail.
