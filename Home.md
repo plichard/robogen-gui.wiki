@@ -57,6 +57,9 @@ Two new folders will be created here during evolutions,`tmp` and `runs`.
 Hover over a configuration or a run entry to see its folder name.
 You can also specify hand-written configuration files in the `Custom File` field and check the box. This is useful for example to use a robot configuration with a brain, since the interface does not support brains yet. The most common use is probably reusing the result of an evolution.
 
+### SOME WEIRD THINGS
+- The custom scenario path **has to be relative** for some reason
+
 ### BUILDING
 If you need this for another platform:
 1) Clone the source ...
