@@ -1,5 +1,6 @@
 ### DISCLAIMER
 I don't guarantee anything. This program could make your computer explode or eat your dog.
+It provides a graphical interface to the desktop version of robogen. See http://robogen.org/docs/usage-examples/#Desktop_version for more information.  
 
 ### FIRST TIME ONLY
 1) Either clone/build or [download](https://drive.google.com/open?id=0B7qcoWQ5sRifblpON1h4ODJoQk0) this program (windows 64bit).
