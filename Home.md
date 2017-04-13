@@ -40,7 +40,7 @@ Two new folders will be created here during evolutions.,`tmp` and `runs`.
 2) Check out the **evolution** tab, it contains sane default values.
 3) Check out the **simulation** tab, it contains sane default values as well.
 4) Check out the **robot** tab, it contains a default robot configuration with only a root node. You can load a pre-existing robot file with the Load button (.txt or .json).( Brain definitions are not yet supported.)
-5) Go to the **overview** tab (no needed to evolve)
+5) Go to the **overview** tab (not needed to evolve)
 6) Make sure you configuration is selected in the list on the left
 7) Hit evolve
 8) A new `run_xxxxxxx` entry should appear in the middle list view. The name corresponds to the current date__time (and a number).
