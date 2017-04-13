@@ -12,7 +12,7 @@ It provides a GUI (Graphical User Interface) for the desktop version of robogen.
 
 We need to tell this program where it can find the robogen executables (evolver, server, file-viewer).
 
-1) Open `C:/path/to/robogen-gui/config.json`
+1) Open `C:/path/to/robogen-gui/config.json` in a text editor of your choice
 2) Fill in the run folder of the robogen-windows as follows:
 
 ```json
@@ -21,10 +21,9 @@ We need to tell this program where it can find the robogen executables (evolver,
     "build-path" : "C:/path/to/robogen-windows/run"
 }
 ```
-Use the forward slash / in the path, \ causes issues.
+**Use the forward slash** / in the path, \ causes issues.
 
 3) Launch `C:/path/to/robogen-gui/robogen-gui.exe`
-4) You can probably cancel the firewall prompt. (have to check)
 
 ### NEW PROJECT
 Everything is done with a project. By default this programs start with a new empty project. 
@@ -35,7 +34,7 @@ If you need a new one, go to `File->New Project`.
 
 A new file called `project.json` is created in this folder. This file is maintained automaticaly, don't touch it. (Unless you know what you are doing).
 Two new folders will be created here during evolutions,`tmp` and `runs`. 
-- `tmp` contains the setup files for the simulation, evolution and robot that are given to robogen. Don't touch this one neither.
+- `tmp` contains the setup files for the simulation, evolution and robot that are given to robogen.
 - `runs` contains all the results of evolutions, you can access all the files but **don't** delete/change them without using this interface.
 
 (more details coming soon)
@@ -52,7 +51,7 @@ Two new folders will be created here during evolutions,`tmp` and `runs`.
 9) Click on the run entry. (you can rename it by double clicking and delete with the delete key)
 10) A list of best generations appear in the right-most list view. Click on any of them and hit Simulate. This runs the simulation using the selected best generation of the evolution and shows it in the robogen file-viewer. You can rotate the view with your mouse.
 11) While a run entry is selected, you can hit analyze to plot the fitness max, average and std across all the generations
-12) You can also hit the `WebGL` button and it will generate a `web/webGL.json` file in your project directory. You can drag&drop this file onto the [robogen online viewer](http://robogen.org/app/robogen-webgl-viewer/) to see your robot in action. Don't leave the `web` folder open or the next webgl generation will fail.
+12) You can also hit the `WebGL` button and it will generate a `web/webGL.json` file in your project directory. You can drag&drop this file onto the [robogen online viewer](http://robogen.org/app/robogen-webgl-viewer/) to see your robot in action. **Don't leave the `web` folder open** or the next webgl generation will fail.
 
 Hover over a configuration or a run entry to see its folder name.
 You can also specify hand-written configuration files in the `Custom File` field and check the box. This is useful for example to use a robot configuration with a brain, since the interface does not support brains yet. The most common use is probably reusing the result of an evolution.
