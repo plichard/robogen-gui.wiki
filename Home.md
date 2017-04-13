@@ -29,7 +29,7 @@ Everything is done with a project. By default this programs opens with a new emp
 If you need a new one, go to `File->New Project`.
 
 1) Go to `File->Save Project` or hit `ctrl+s`. 
-2) Create then select an empty folder of your choice
+2) Create then select an _**empty**_ folder of your choice
 
 A new file called `project.json` is created in this folder. This file is maintained automaticaly, don't touch it. (Unless you know what you are doing)
 Two new folders will be created here during evolutions.,`tmp` and `runs`. 
