@@ -21,6 +21,7 @@ We need to tell this program where it can find the robogen executables (evolver,
     "build-path" : "C:/path/to/robogen-windows/run"
 }
 ```
+Use the forward slash / in the path, \ causes issues.
 
 3) Launch `C:/path/to/robogen-gui/robogen-gui.exe`
 4) You can probably cancel the firewall prompt. (have to check)
