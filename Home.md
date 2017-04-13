@@ -54,3 +54,7 @@ Two new folders will be created here during evolutions,`tmp` and `runs`.
 12) You can also hit the `WebGL` button and it will generate a `web/webGL.json` file in your project directory. You can drag&drop this file onto the [robogen online viewer](http://robogen.org/app/robogen-webgl-viewer/) to see your robot in action. Don't leave the `web` folder open or the next webgl generation will fail.
 
 Hover over a configuration or a run entry to see its folder name.
+
+### BUILDING
+If you need this for another platform:
+1) Clone the source ...
